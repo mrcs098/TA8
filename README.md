@@ -36,10 +36,13 @@ The setup script creates `.env` when needed, generates the application key, runs
 
 ## Screenshots
 
-![Homepage](screenshots/01-home.png)
-![Login](screenshots/02-login.png)
-![Customers](screenshots/03-customers.png)
-![Users](screenshots/04-users.png)
+<img width="848" height="715" alt="Screenshot 2026-11-30 231715" src="https://github.com/user-attachments/assets/3936b748-b517-4d2b-9816-a9e16d576378" />
+<img width="906" height="618" alt="Screenshot 2026-11-30 231732" src="https://github.com/user-attachments/assets/25341172-faae-413b-97cf-5f5085371e2b" />
+<img width="880" height="571" alt="Screenshot 2026-11-30 231803" src="https://github.com/user-attachments/assets/99c3cec6-4f55-4727-9712-f688291d6e24" />
+<img width="907" height="665" alt="Screenshot 2026-11-30 231858" src="https://github.com/user-attachments/assets/81290867-b151-462d-a9dc-e3d164aa1209" />
+
+
+
 
 ## Demo login
 
