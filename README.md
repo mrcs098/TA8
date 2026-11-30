@@ -34,6 +34,13 @@ Then open <http://127.0.0.1:8000>.
 
 The setup script creates `.env` when needed, generates the application key, runs migrations, seeds sample data, and creates the public storage link. The included `setup-windows.bat` runs the same workflow on Windows.
 
+## Screenshots
+
+![Homepage](screenshots/01-home.png)
+![Login](screenshots/02-login.png)
+![Customers](screenshots/03-customers.png)
+![Users](screenshots/04-users.png)
+
 ## Demo login
 
 Use the seeded administrator account for the access-control check:
