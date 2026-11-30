@@ -1,0 +1,19 @@
+IT0049 TFA8 - COUNTER POS
+
+1. Open PowerShell in this folder.
+2. Run: composer install
+3. Run: php scripts/setup.php
+4. Run: php artisan serve --host=127.0.0.1 --port=8000
+5. Open: http://127.0.0.1:8000
+
+Access-control check:
+  Protected route: http://127.0.0.1:8000/customers
+  Demo email: admin@counterpos.test
+  Demo password: password
+
+Expected behavior:
+  - Logged-out visitors are redirected to /login.
+  - Logged-in users can manage customer and user accounts.
+  - Sign out invalidates the session and protects the resource pages again.
+
+The full setup guide and route map are in README.md.
